@@ -1,6 +1,6 @@
 cask "shokirei" do
-  version "0.5.0"
-  sha256 "7cc3f387fd0aac2fb8c35371e25c5881a0647e8fc79a565594dcf7599420baa7"
+  version "0.6.0"
+  sha256 "8cf6b09f6bc2316a9751936db0ce7f47c7173406132ebfcb087a5a6d6fc7026e"
 
   url "https://github.com/kakilangit/shokirei/releases/download/v#{version}/Shokirei-#{version}-universal.dmg"
   name "Shokirei"
