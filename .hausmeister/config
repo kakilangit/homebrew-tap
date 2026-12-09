@@ -1,11 +1,10 @@
-# .hausmeister/config: read by agents and hooks with `git config -f .hausmeister/config <key>`.
-# Keys and defaults: core/config.md in the agentic-engineering package.
+# The repository's rules (TOML). Keys: docs/config.md in the hausmeister repo.
 [repo]
-	tier = production
-	default-branch = main
-	push-default-branch = false
+tier = "production"
+default-branch = "main"
+push-default-branch = false
 [identity]
-	name = kakilangit
-	email = dev@rttf.dev
+name = "kakilangit"
+email = "dev@rttf.dev"
 [deploy]
-	trigger = merge:main
+trigger = ["merge:main"]
